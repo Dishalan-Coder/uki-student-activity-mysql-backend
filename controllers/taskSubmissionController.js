@@ -54,3 +54,43 @@ const deleteSubmission = asyncHandler(async (req, res) => {
 });
 
 module.exports = { createSubmission, getSubmissions, getSubmissionsByStudent, getSubmissionsByTask, reviewSubmission, deleteSubmission };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Task submission and result management module
