@@ -49,3 +49,15 @@ const deleteAttendance = asyncHandler(async (req, res) => {
 });
 
 module.exports = { createAttendance, getAttendance, getAttendanceById, getAttendanceByStudent, getAttendanceByCourse, updateAttendance, deleteAttendance };
+
+
+
+
+
+
+
+
+
+
+
+// Attendance management module
