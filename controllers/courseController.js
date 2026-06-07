@@ -35,3 +35,38 @@ const deleteCourse = asyncHandler(async (req, res) => {
 });
 
 module.exports = { createCourse, getCourses, getCourseById, updateCourse, deleteCourse };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Course management module
