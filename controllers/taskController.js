@@ -40,3 +40,42 @@ const deleteTask = asyncHandler(async (req, res) => {
 });
 
 module.exports = { createTask, getTasks, getTaskById, getTasksByCourse, updateTask, deleteTask };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Task management module
