@@ -58,3 +58,27 @@ const profile = asyncHandler(async (req, res) => {
 });
 
 module.exports = { register, login, profile };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Authentication module: register, login, and profile
