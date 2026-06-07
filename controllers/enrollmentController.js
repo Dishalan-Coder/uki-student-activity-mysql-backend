@@ -46,3 +46,15 @@ const deleteEnrollment = asyncHandler(async (req, res) => {
 });
 
 module.exports = { createEnrollment, getEnrollments, getEnrollmentsByStudent, getEnrollmentsByCourse, updateEnrollment, deleteEnrollment };
+
+
+
+
+
+
+
+
+
+
+
+// Enrollment management module
