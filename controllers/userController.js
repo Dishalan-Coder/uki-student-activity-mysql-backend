@@ -28,3 +28,18 @@ const deleteUser = asyncHandler(async (req, res) => {
 });
 
 module.exports = { getUsers, getUserById, updateUser, deleteUser };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// User management module
